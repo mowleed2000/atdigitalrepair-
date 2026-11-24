@@ -24,7 +24,7 @@
         html += '<div class="contact-mini-list" style="margin-top:18px;">';
         html += '<div><i class="fa-solid fa-location-dot" style="color:var(--primary);"></i> 79 The Broadway, London W13 9BP</div>';
         html += '<div><i class="fa-brands fa-whatsapp" style="color:#25d366;"></i> <a href="https://wa.me/447448885755" target="_blank" rel="noopener">020 8579 9899</a></div>';
-        html += '<div><i class="fa-solid fa-envelope" style="color:var(--primary);"></i> <a href="mailto:info@atdigital.co.uk">info@atdigital.co.uk</a></div>';
+        html += '<div><i class="fa-solid fa-envelope" style="color:var(--primary);"></i> <a href="mailto:atdigital786@gmail.com">atdigital786@gmail.com</a></div>';
         html += '</div>';
         html += '<div class="sl-cta-row">';
         html += '<a class="btn btn-primary" href="tel:02085799899"><i class="fa-solid fa-phone"></i> Call the shop</a>';
@@ -100,7 +100,7 @@
         var trustItems = [
             { icon: 'fa-star', title: '4.7 on Google', text: '66 reviews for this The Broadway, West Ealing shop.' },
             { icon: 'fa-location-dot', title: 'West Ealing', text: '79 The Broadway, London W13 9BP. Walk in seven days.' },
-            { icon: 'fa-clock', title: 'Open late', text: 'Mon–Sat 10:00am–6:30pm. Sunday 10am–9pm.' },
+            { icon: 'fa-clock', title: 'Open late', text: 'Mon–Sat 10:00am–6:30pm · Sun 11:00am–4:00pm' },
             { icon: 'fa-phone', title: 'Talk to the shop', text: 'Call or WhatsApp 020 8579 9899 before you travel if you want to check parts.' }
         ];
         if (data.warranty) {

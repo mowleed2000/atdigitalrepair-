@@ -401,7 +401,7 @@ window.SERVICE_PAGES = {
     },
     'phones-in-store': {
         formTitle: 'Phones In Store',
-        intro: 'Tested used iPhones and Androids on the shelf — ask Anu to go through a handset before you pay.',
+        intro: 'Tested used iPhones and Androids on the shelf — ask our technicians to go through a handset before you pay.',
         included: [
             { title: 'Try in store', text: 'Look at the screen, cameras and battery health on the counter before you buy.' },
             { title: 'Setup help', text: 'We can move your SIM and help you into the new phone in the shop.' },
