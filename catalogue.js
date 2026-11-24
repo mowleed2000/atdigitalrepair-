@@ -74,25 +74,35 @@
     function getFilteredProducts(query) {
         if (typeof productsData === 'undefined') return [];
         var q = (query || '').toLowerCase().trim();
+        var terms = normalizeSearchText(q).split(/\s+/).filter(Boolean);
         return productsData.filter(function (product) {
             if (q) {
-                var nameMatch = (product.name || '').toLowerCase().indexOf(q) !== -1;
-                var brandMatch = (product.brand || '').toLowerCase().indexOf(q) !== -1;
-                var descMatch = (product.description || '').toLowerCase().indexOf(q) !== -1;
-                var flavorMatch = (product.flavors || []).some(function (f) {
-                    return String(f).toLowerCase().indexOf(q) !== -1;
-                });
-                var variantMatch = (product.variants || []).some(function (v) {
-                    return String(v).toLowerCase().indexOf(q) !== -1;
-                });
-                var modelMatch = (product.models || []).some(function (m) {
-                    return String(m).toLowerCase().indexOf(q) !== -1;
-                });
-                var match = nameMatch || brandMatch || descMatch || flavorMatch || variantMatch || modelMatch;
-                if (!match) return false;
+                var searchableText = normalizeSearchText([
+                    product.name,
+                    product.category,
+                    product.brand,
+                    product.description,
+                    (product.flavors || []).join(' '),
+                    (product.variants || []).join(' '),
+                    (product.models || []).join(' ')
+                ].join(' '));
+                if (!terms.every(function (term) { return searchableText.indexOf(term) !== -1; })) return false;
             }
             return currentCategory === 'All Products' || product.category === currentCategory;
         });
+    }
+
+    function normalizeSearchText(value) {
+        return String(value || '').toLowerCase()
+            .replace(/[^a-z0-9]+/g, ' ')
+            .trim()
+            .split(/\s+/)
+            .map(function (word) {
+                if (word.length > 4 && /ies$/.test(word)) return word.slice(0, -3) + 'y';
+                if (word.length > 3 && /s$/.test(word)) return word.slice(0, -1);
+                return word;
+            })
+            .join(' ');
     }
 
     function observeNewImages(root) {
