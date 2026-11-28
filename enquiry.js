@@ -1,71 +1,44 @@
 (function () {
     'use strict';
 
-    function handleEnquiry(event) {
-        event.preventDefault();
+    var whatsappNumber = '442085799899';
 
-        var form = event.target;
-        var feedback = document.getElementById('formFeedback');
-        var submitBtn = form.querySelector('button[type="submit"]');
-        var originalBtnHtml = submitBtn ? submitBtn.innerHTML : '';
-
-        if (submitBtn) {
-            submitBtn.disabled = true;
-            submitBtn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Sending...';
+    function fieldLabel(field) {
+        if (field.labels && field.labels.length) {
+            return field.labels[0].textContent.trim().replace(/\s+/g, ' ');
         }
-
-        var nameEl = document.getElementById('name');
-        var phoneEl = document.getElementById('phone');
-        var deviceEl = document.getElementById('device');
-        var issueEl = document.getElementById('issue');
-        var conditionEl = document.getElementById('condition');
-        var serviceEl = document.getElementById('serviceType');
-        var serviceLabel = serviceEl && serviceEl.value ? serviceEl.value : '';
-
-        var formData = new FormData();
-        formData.append('access_key', '5bc83c79-247a-42c2-901d-72ec0b4e0573');
-        formData.append('name', nameEl ? nameEl.value : '');
-        formData.append('phone', phoneEl ? phoneEl.value : '');
-
-        if (deviceEl && conditionEl) {
-            formData.append('subject', 'Trade-In Valuation: ' + deviceEl.value);
-            formData.append('details', 'Device: ' + deviceEl.value + '\nCondition: ' + conditionEl.value);
-        } else if (deviceEl && issueEl) {
-            formData.append('subject', (serviceLabel ? serviceLabel + ': ' : 'New Repair Enquiry: ') + deviceEl.value);
-            formData.append('details', (serviceLabel ? 'Service: ' + serviceLabel + '\n' : '') + 'Device: ' + deviceEl.value + '\nIssue: ' + issueEl.value);
-        } else {
-            formData.append('subject', serviceLabel || 'Website Enquiry');
+        if (field.id) {
+            var label = document.querySelector('label[for="' + field.id + '"]');
+            if (label) return label.textContent.trim().replace(/\s+/g, ' ');
         }
-
-        fetch('https://api.web3forms.com/submit', {
-            method: 'POST',
-            body: formData
-        })
-            .then(function (res) { return res.json(); })
-            .then(function (data) {
-                if (!feedback) return;
-                if (data.success) {
-                    feedback.style.color = '#f87171';
-                    feedback.textContent = 'Enquiry sent! We will contact you shortly.';
-                    form.reset();
-                } else {
-                    feedback.style.color = '#ef4444';
-                    feedback.textContent = 'Submission failed, please try again.';
-                }
-            })
-            .catch(function () {
-                if (feedback) {
-                    feedback.style.color = '#ef4444';
-                    feedback.textContent = 'Submission failed, check your network connection.';
-                }
-            })
-            .finally(function () {
-                if (submitBtn) {
-                    submitBtn.disabled = false;
-                    submitBtn.innerHTML = originalBtnHtml;
-                }
-            });
+        return field.name || field.id || 'Details';
     }
 
+    function handleEnquiry(event) {
+        var form = event.target;
+        if (!form || !form.matches('form.enquiry-form')) return;
+
+        event.preventDefault();
+        event.stopImmediatePropagation();
+
+        var lines = ['Hello, I would like to make an enquiry:'];
+        Array.prototype.forEach.call(form.elements, function (field) {
+            if (!field.name && !field.id) return;
+            if (field.name === 'access_key' || field.name === 'subject' || field.disabled || field.type === 'submit' || field.type === 'button') return;
+            if ((field.type === 'radio' || field.type === 'checkbox') && !field.checked) return;
+            if (!String(field.value || '').trim()) return;
+
+            lines.push(fieldLabel(field) + ': ' + String(field.value).trim());
+        });
+
+        var subject = form.querySelector('input[name="subject"]');
+        if (subject && subject.value.trim()) lines.splice(1, 0, 'Enquiry: ' + subject.value.trim());
+
+        var url = 'https://wa.me/' + whatsappNumber + '?text=' + encodeURIComponent(lines.join('\n'));
+        window.open(url, '_blank', 'noopener,noreferrer');
+    }
+
+    document.addEventListener('submit', handleEnquiry, true);
     window.handleEnquiry = handleEnquiry;
 })();
+
