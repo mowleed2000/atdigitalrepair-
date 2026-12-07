@@ -3,10 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Social Media Strategy & Campaign | A&T Digital Repair Centre</title>
-    <meta name="description" content="Social media posts, captions, hashtags, and strategic goals for A&T Digital Repair Centre in West Ealing.">
+    <title>Social Media Strategy & Campaign | A&amp;T Digital Repair Center</title>
+    <meta name="description" content="Social media posts, captions, hashtags, and strategic goals for A&amp;T Digital Repair Center in West Ealing.">
     <link rel="preload" href="style.css?v=20260819_mlr12" as="style">
     <link rel="stylesheet" href="style.css?v=20260819_mlr12">
+    <!-- GA4 (gtag.js). Consent Mode starts denied and the tag is not loaded until Accept. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500
+      });
+      window.atdrLoadGA = function () {
+        window.atdrConsent = 'granted';
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        if (window.atdrGALoaded) return;
+        window.atdrGALoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8V2P1CXP0J';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-8V2P1CXP0J');
+      };
+      try {
+        var atdrStored = localStorage.getItem('atdr_consent');
+        if (atdrStored === 'granted') window.atdrLoadGA();
+        else if (atdrStored === 'denied') window.atdrConsent = 'denied';
+      } catch (e) {}
+    </script>
+    <script src="tracking.js" defer></script>
+    <script src="consent-banner.js" defer></script>
 </head>
 <body>
 
@@ -28,7 +59,7 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <span class="logo-main">A&T Digital Repair Centre</span>
+                <span class="logo-main">A&amp;T Digital Repair Center</span>
                 <span class="logo-sub">79 THE BROADWAY · WEST EALING W13</span>
             </a>
             <ul class="nav-links" id="navLinks">
@@ -138,7 +169,7 @@
 
                     <div class="section-label">Suggested Caption</div>
                     <div class="caption-box" id="caption-1">
-                        Shattered screen? Battery draining in minutes? 📱💻 Don't stress! Bring your device back to life with expert tech repairs at A&T Digital Repair Centre. We use 100% genuine parts, offer quick turnaround times, and provide a full warranty on all screen and battery replacements. Trusted local repairs you can count on!
+                        Shattered screen? Battery draining in minutes? 📱💻 Don't stress! Bring your device back to life with expert tech repairs at A&amp;T Digital Repair Center. We use 100% genuine parts, offer quick turnaround times, and provide a full warranty on all screen and battery replacements. Trusted local repairs you can count on!
                     </div>
 
                     <div class="section-label">Target Hashtags</div>
@@ -164,12 +195,12 @@
                     
                     <div class="section-label">Strategic Objective</div>
                     <p style="color: #64748b; font-size: 0.95rem; margin-bottom: 20px; line-height: 1.6;">
-                        Highlights same-day PS5 & Xbox HDMI repairs and dead laptop motherboard micro-soldering. Differentiates A&T Digital Repair Centre from competitors who take 1–2 days, driving high-profit technical jobs.
+                        Highlights same-day PS5 & Xbox HDMI repairs and dead laptop motherboard micro-soldering. Differentiates A&amp;T Digital Repair Center from competitors who take 1–2 days, driving high-profit technical jobs.
                     </p>
 
                     <div class="section-label">Suggested Caption</div>
                     <div class="caption-box" id="caption-2">
-                        Damaged HDMI port on your PS5 or Xbox Series X? Laptop completely dead with no power? 🎮💻 Don't wait 2–3 days elsewhere! A&T Digital Repair Centre provides same-day HDMI port replacement and component-level motherboard repairs with 100% free diagnostics. Visit us at 79 The Broadway, West Ealing or message us on WhatsApp!
+                        Damaged HDMI port on your PS5 or Xbox Series X? Laptop completely dead with no power? 🎮💻 Don't wait 2–3 days elsewhere! A&amp;T Digital Repair Center provides same-day HDMI port replacement and component-level motherboard repairs with 100% free diagnostics. Visit us at 79 The Broadway, West Ealing or message us on WhatsApp!
                     </div>
 
                     <div class="section-label">Target Hashtags</div>

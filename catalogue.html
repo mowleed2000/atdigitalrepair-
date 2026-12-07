@@ -3,10 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Product &amp; Tech Catalogue | A&T Digital Repair Centre</title>
+    <title>Product &amp; Tech Catalogue | A&amp;T Digital Repair Center</title>
     <meta name="description" content="Browse live in-store stock — laptops, PC components, smartphones, adapters, cables, and tech accessories. Free diagnostics. Call 020 8579 9899.">
     <link rel="preload" href="style.css?v=20261118_at1" as="style">
     <link rel="stylesheet" href="style.css?v=20261118_at1">
+    <!-- GA4 (gtag.js). Consent Mode starts denied and the tag is not loaded until Accept. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500
+      });
+      window.atdrLoadGA = function () {
+        window.atdrConsent = 'granted';
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        if (window.atdrGALoaded) return;
+        window.atdrGALoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8V2P1CXP0J';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-8V2P1CXP0J');
+      };
+      try {
+        var atdrStored = localStorage.getItem('atdr_consent');
+        if (atdrStored === 'granted') window.atdrLoadGA();
+        else if (atdrStored === 'denied') window.atdrConsent = 'denied';
+      } catch (e) {}
+    </script>
+    <script src="tracking.js" defer></script>
+    <script src="consent-banner.js" defer></script>
 </head>
 <body>
 
@@ -24,7 +55,7 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <span class="logo-main">A&T Digital Repair Centre</span>
+                <span class="logo-main">A&amp;T Digital Repair Center</span>
                 <span class="logo-sub">79 THE BROADWAY · WEST EALING W13</span>
             </a>
             <ul class="nav-links" id="navLinks">
@@ -185,7 +216,7 @@
         <div class="container">
             <div class="footer-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 30px; margin-bottom: 40px;">
                 <div class="footer-col">
-                    <h3 style="color: #ffffff; font-size: 1.05rem; font-weight: 800; margin-bottom: 16px;">A&T Digital Repair Centre</h3>
+                    <h3 style="color: #ffffff; font-size: 1.05rem; font-weight: 800; margin-bottom: 16px;">A&amp;T Digital Repair Center</h3>
                     <p style="color: #94a3b8; font-size: 0.88rem; line-height: 1.6; margin-bottom: 16px;">Serving West Ealing with professional computer, laptop, console & phone repairs, 100% Free Diagnostics, and express fixes.</p>
                     <p style="color: #34d399; font-weight: 700; font-size: 0.9rem;"><i class="fa-solid fa-location-dot"></i> 79 The Broadway, London W13 9BP</p>
                 </div>
@@ -219,7 +250,7 @@
                 </div>
             </div>
             <div style="text-align: center; border-top: 1px solid rgba(0,208,132,0.15); padding-top: 20px; color: #64748b; font-size: 0.8rem;">
-                © 2026 A&T Digital Repair Centre. All rights reserved.
+                © 2026 A&amp;T Digital Repair Center. All rights reserved.
             </div>
         </div>
     </footer>

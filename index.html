@@ -3,11 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>A&T Digital Repair Centre | West Ealing Phone, Laptop, PC &amp; Console Repairs</title>
-    <meta name="description" content="A&T Digital Repair Centre at 79 The Broadway, London W13 9BP. Express walk-in phone &amp; laptop repairs, instant PS5/Xbox HDMI port fixes, data recovery, PC builds &amp; trade-in. 100% Free diagnostics. Call 020 8579 9899.">
+    <title>A&amp;T Digital Repair Center | West Ealing Phone, Laptop, PC &amp; Console Repairs</title>
+    <meta name="description" content="A&amp;T Digital Repair Center at 79 The Broadway, London W13 9BP. Express walk-in phone &amp; laptop repairs, instant PS5/Xbox HDMI port fixes, data recovery, PC builds &amp; trade-in. 100% Free diagnostics. Call 020 8579 9899.">
     <link rel="preload" href="style.css?v=20260819_mlr12" as="style">
     <link rel="stylesheet" href="style.css?v=20260819_mlr12">
     <link rel="preload" as="image" href="assets/exterior.webp">
+    <!-- GA4 (gtag.js). Consent Mode starts denied and the tag is not loaded until Accept. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500
+      });
+      window.atdrLoadGA = function () {
+        window.atdrConsent = 'granted';
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        if (window.atdrGALoaded) return;
+        window.atdrGALoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8V2P1CXP0J';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-8V2P1CXP0J');
+      };
+      try {
+        var atdrStored = localStorage.getItem('atdr_consent');
+        if (atdrStored === 'granted') window.atdrLoadGA();
+        else if (atdrStored === 'denied') window.atdrConsent = 'denied';
+      } catch (e) {}
+    </script>
+    <script src="tracking.js" defer></script>
+    <script src="consent-banner.js" defer></script>
 </head>
 <body>
 
@@ -27,7 +58,7 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <span class="logo-main">A&T Digital Repair Centre</span>
+                <span class="logo-main">A&amp;T Digital Repair Center</span>
                 <span class="logo-sub">79 THE BROADWAY · WEST EALING W13</span>
             </a>
             <ul class="nav-links" id="navLinks">
@@ -154,11 +185,11 @@
                     </div>
 
                     <div class="slide active">
-                        <img src="assets/exterior.webp" alt="A&T Digital Repair Centre storefront at 79 The Broadway" class="slide-img storefront-photo" fetchpriority="high" decoding="async" width="640" height="480">
+                        <img src="assets/exterior.webp" alt="A&amp;T Digital Repair Center storefront at 79 The Broadway" class="slide-img storefront-photo" fetchpriority="high" decoding="async" width="640" height="480">
                         <div class="slide-caption">
                             <i class="fa-solid fa-store" style="color: #00d084; font-size: 1.2rem;"></i>
                             <div>
-                                <strong>A&T Digital Repair Centre</strong>
+                                <strong>A&amp;T Digital Repair Center</strong>
                                 <span>79 The Broadway, West Ealing, London W13 9BP</span>
                             </div>
                         </div>
@@ -370,7 +401,7 @@
                     <div style="padding: 22px; flex: 1; display: flex; flex-direction: column;">
                         <span style="display: inline-block; align-self: center; background: #00d084; color: #041016; font-size: 0.75rem; font-weight: 800; padding: 4px 10px; border-radius: 99px; text-transform: uppercase; margin-bottom: 10px;">Community Reward</span>
                         <h3 style="color: #ffffff; font-size: 1.25rem; font-weight: 700; margin-bottom: 8px;">10% Referral Discount</h3>
-                        <p style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; margin: 0;">Recommend a colleague, friend, or neighbour to A&T Digital Repair Centre. When they book a repair, you both get 10% off your repair bill.</p>
+                        <p style="color: #cbd5e1; font-size: 0.9rem; line-height: 1.6; margin: 0;">Recommend a colleague, friend, or neighbour to A&amp;T Digital Repair Center. When they book a repair, you both get 10% off your repair bill.</p>
                     </div>
                 </div>
             </div>
@@ -503,7 +534,7 @@
             <div class="section-header text-center">
                 <span class="section-tag" style="color: #f59e0b;"><i class="fa-solid fa-star"></i> Google Reviews · 4.8★ from 205+ Reviews</span>
                 <h2 style="color:#ffffff;">What Our Customers Say</h2>
-                <p>Authentic 5-star Google reviews for A&T Digital Repair Centre on The Broadway, West Ealing.</p>
+                <p>Authentic 5-star Google reviews for A&amp;T Digital Repair Center on The Broadway, West Ealing.</p>
             </div>
 
             <div class="reviews-grid">
@@ -520,7 +551,7 @@
                             <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                         </div>
                     </div>
-                    <p class="review-quote">“Raj at AT Digital was an absolute lifesaver. Fixed my PS5 HDMI port on the exact same day while other shops told me 2 to 3 days! Fair price, transparent communication, and top tier workmanship.”</p>
+                    <p class="review-quote">“Raj at A&amp;T Digital was an absolute lifesaver. Fixed my PS5 HDMI port on the exact same day while other shops told me 2 to 3 days! Fair price, transparent communication, and top tier workmanship.”</p>
                 </article>
 
                 <article class="review-card">
@@ -536,7 +567,7 @@
                             <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                         </div>
                     </div>
-                    <p class="review-quote">“Brought my dead gaming laptop in with no power. Other shops quoted an extortionate whole-board replacement, but AT Digital diagnosed a blown capacitor, micro-soldered it and revived all my files. Incredible work!”</p>
+                    <p class="review-quote">“Brought my dead gaming laptop in with no power. Other shops quoted an extortionate whole-board replacement, but A&amp;T Digital diagnosed a blown capacitor, micro-soldered it and revived all my files. Incredible work!”</p>
                 </article>
 
                 <article class="review-card">
@@ -584,7 +615,7 @@
                             <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
                         </div>
                     </div>
-                    <p class="review-quote">“My external hard drive stopped being recognised with all my university coursework. They recovered 100% of my data when I thought it was gone forever. Cannot thank the AT Digital team enough!”</p>
+                    <p class="review-quote">“My external hard drive stopped being recognised with all my university coursework. They recovered 100% of my data when I thought it was gone forever. Cannot thank the A&amp;T Digital team enough!”</p>
                 </article>
 
                 <article class="review-card">
@@ -663,7 +694,7 @@
         <div class="container footer-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto;">
             <div class="footer-col">
                 <a href="index.html" class="logo">
-                    <span class="logo-main" style="color: #ffffff; font-weight: 800; font-size: 1rem;">A&T Digital Repair Centre</span><br>
+                    <span class="logo-main" style="color: #ffffff; font-weight: 800; font-size: 1rem;">A&amp;T Digital Repair Center</span><br>
                     <span class="logo-sub" style="color: #34d399; font-size: 0.75rem; letter-spacing: 0.1em;">79 THE BROADWAY · WEST EALING W13</span>
                 </a>
                 <p style="margin-top: 14px; font-size: 0.88rem; color: #cbd5e1; line-height: 1.6;">
@@ -708,7 +739,7 @@
         </div>
 
         <div style="text-align: center; margin-top: 36px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.05); color: #94a3b8; font-size: 0.82rem;">
-            <p>© 2026 A&T Digital Repair Centre. All rights reserved.</p>
+            <p>© 2026 A&amp;T Digital Repair Center. All rights reserved.</p>
         </div>
     </footer>
 

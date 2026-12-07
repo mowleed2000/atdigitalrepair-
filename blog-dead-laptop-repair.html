@@ -3,10 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dead Laptop With No Power: Motherboard Diagnostics & Repair | A&T Digital Repair Centre UK</title>
+    <title>Dead Laptop With No Power: Motherboard Diagnostics & Repair | A&amp;T Digital Repair Center UK</title>
     <meta name="description" content="Laptop completely dead, won't charge or turn on? Learn how component-level micro-soldering and power rail diagnostics can save your laptop without replacing the board.">
     <link rel="preload" href="style.css?v=20261118_at1" as="style">
     <link rel="stylesheet" href="style.css?v=20261118_at1">
+    <!-- GA4 (gtag.js). Consent Mode starts denied and the tag is not loaded until Accept. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500
+      });
+      window.atdrLoadGA = function () {
+        window.atdrConsent = 'granted';
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        if (window.atdrGALoaded) return;
+        window.atdrGALoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8V2P1CXP0J';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-8V2P1CXP0J');
+      };
+      try {
+        var atdrStored = localStorage.getItem('atdr_consent');
+        if (atdrStored === 'granted') window.atdrLoadGA();
+        else if (atdrStored === 'denied') window.atdrConsent = 'denied';
+      } catch (e) {}
+    </script>
+    <script src="tracking.js" defer></script>
+    <script src="consent-banner.js" defer></script>
 </head>
 <body>
     <div class="top-bar">
@@ -21,7 +52,7 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <span class="logo-main">A&T Digital Repair Centre</span>
+                <span class="logo-main">A&amp;T Digital Repair Center</span>
                 <span class="logo-sub">79 THE BROADWAY · WEST EALING W13</span>
             </a>
             <ul class="nav-links" id="navLinks">
@@ -104,7 +135,7 @@
                 </div>
                 <h2 style="color:#fff; font-family:system-ui, -apple-system, 'Segoe UI', sans-serif; font-size:1.8rem; margin-bottom:16px;">Component-Level Repair vs Total Motherboard Replacement</h2>
                 <p style="color:#94a3b8; font-size:1.02rem; line-height:1.7; margin-bottom:16px;">When you take a dead laptop to big-box retailers or manufacturer service centres, their standard policy is to replace the entire logic board — often quoting more than the laptop is worth. But in reality, laptops rarely experience total board destruction.</p>
-                <p style="color:#94a3b8; font-size:1.02rem; line-height:1.7; margin-bottom:16px;">At <strong>A&T Digital Repair Centre</strong>, we specialize in component-level micro-soldering. Using thermal cameras, lab power supplies, and digital multimeters, our technicians inject low voltage into the main power rails (such as PPBUS_G3H or 19V DC input) to isolate the exact micro-component causing the short circuit.</p>
+                <p style="color:#94a3b8; font-size:1.02rem; line-height:1.7; margin-bottom:16px;">At <strong>A&amp;T Digital Repair Center</strong>, we specialize in component-level micro-soldering. Using thermal cameras, lab power supplies, and digital multimeters, our technicians inject low voltage into the main power rails (such as PPBUS_G3H or 19V DC input) to isolate the exact micro-component causing the short circuit.</p>
 
                 <h3 style="color:#fff; font-size:1.3rem; margin:24px 0 12px;">Common Causes of "No Power" In Laptops</h3>
                 <ul style="color:#cbd5e1; line-height:1.8; margin-left:20px; margin-bottom:24px;">
@@ -147,7 +178,7 @@
         <div class="container footer-grid">
             <div class="footer-col">
                 <a href="index.html" class="logo">
-                    <span class="logo-main">A&T Digital Repair Centre</span>
+                    <span class="logo-main">A&amp;T Digital Repair Center</span>
                     <span class="logo-sub">79 THE BROADWAY · WEST EALING W13</span>
                 </a>
                 <p style="margin-top: 14px; font-size: 0.88rem; color: #94a3b8;">

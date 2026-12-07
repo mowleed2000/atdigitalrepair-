@@ -1,4 +1,4 @@
-// Official A&T Digital Repair Centre UK in-store product catalogue
+// Official A&T Digital Repair Center UK in-store product catalogue
 const productsData = [
   {
     "name": "Dell Latitude 7320 Touch",

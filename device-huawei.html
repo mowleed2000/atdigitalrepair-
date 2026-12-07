@@ -3,10 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Huawei Phone Repair in West Ealing | A&T Digital Repair Centre</title>
+    <title>Huawei Phone Repair in West Ealing | A&amp;T Digital Repair Center</title>
     <meta name="description" content="Huawei screen, battery and charging repairs at 79 The Broadway, West Ealing. Call 020 8579 9899.">
     <link rel="preload" href="style.css?v=20260819_mlr12" as="style">
     <link rel="stylesheet" href="style.css?v=20260819_mlr12">
+    <!-- GA4 (gtag.js). Consent Mode starts denied and the tag is not loaded until Accept. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500
+      });
+      window.atdrLoadGA = function () {
+        window.atdrConsent = 'granted';
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        if (window.atdrGALoaded) return;
+        window.atdrGALoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8V2P1CXP0J';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-8V2P1CXP0J');
+      };
+      try {
+        var atdrStored = localStorage.getItem('atdr_consent');
+        if (atdrStored === 'granted') window.atdrLoadGA();
+        else if (atdrStored === 'denied') window.atdrConsent = 'denied';
+      } catch (e) {}
+    </script>
+    <script src="tracking.js" defer></script>
+    <script src="consent-banner.js" defer></script>
 </head>
 <body>
     <div class="top-bar">
@@ -20,7 +51,7 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <span class="logo-main">A&T Digital Repair Centre</span>
+                <span class="logo-main">A&amp;T Digital Repair Center</span>
                 <span class="logo-sub">79 THE BROADWAY · WEST EALING W13</span>
             </a>
             <ul class="nav-links" id="navLinks">
@@ -221,7 +252,7 @@
         <div class="container footer-grid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto;">
             <div class="footer-col">
                 <a href="index.html" class="logo">
-                    <span class="logo-main" style="color: #ffffff; font-weight: 800; font-size: 1rem;">A&T Digital Repair Centre</span><br>
+                    <span class="logo-main" style="color: #ffffff; font-weight: 800; font-size: 1rem;">A&amp;T Digital Repair Center</span><br>
                     <span class="logo-sub" style="color: #34d399; font-size: 0.75rem; letter-spacing: 0.1em;">79 THE BROADWAY · WEST EALING W13</span>
                 </a>
                 <p style="margin-top: 14px; font-size: 0.88rem; color: #cbd5e1; line-height: 1.6;">
@@ -260,7 +291,7 @@
             </div>
         </div>
         <div style="text-align: center; margin-top: 36px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.05); color: #94a3b8; font-size: 0.82rem;">
-            <p>© 2026 A&T Digital Repair Centre. All rights reserved.</p>
+            <p>© 2026 A&amp;T Digital Repair Center. All rights reserved.</p>
         </div>
     </footer>
     <a href="https://wa.me/442085799899" target="_blank" class="floating-whatsapp-btn" title="Chat on WhatsApp">

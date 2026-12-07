@@ -3,10 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tech Repair Knowledge Hub | A&T Digital Repair Centre</title>
-    <meta name="description" content="Explore expert guides on console HDMI port repairs, professional data recovery, dead laptop diagnostics, MacBook battery health, and trade-in tips from A&T Digital Repair Centre.">
+    <title>Tech Repair Knowledge Hub | A&amp;T Digital Repair Center</title>
+    <meta name="description" content="Explore expert guides on console HDMI port repairs, professional data recovery, dead laptop diagnostics, MacBook battery health, and trade-in tips from A&amp;T Digital Repair Center.">
     <link rel="preload" href="style.css?v=20260819_mlr12" as="style">
     <link rel="stylesheet" href="style.css?v=20260819_mlr12">
+    <!-- GA4 (gtag.js). Consent Mode starts denied and the tag is not loaded until Accept. -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'analytics_storage': 'denied',
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'wait_for_update': 500
+      });
+      window.atdrLoadGA = function () {
+        window.atdrConsent = 'granted';
+        gtag('consent', 'update', { 'analytics_storage': 'granted' });
+        if (window.atdrGALoaded) return;
+        window.atdrGALoaded = true;
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://www.googletagmanager.com/gtag/js?id=G-8V2P1CXP0J';
+        document.head.appendChild(s);
+        gtag('js', new Date());
+        gtag('config', 'G-8V2P1CXP0J');
+      };
+      try {
+        var atdrStored = localStorage.getItem('atdr_consent');
+        if (atdrStored === 'granted') window.atdrLoadGA();
+        else if (atdrStored === 'denied') window.atdrConsent = 'denied';
+      } catch (e) {}
+    </script>
+    <script src="tracking.js" defer></script>
+    <script src="consent-banner.js" defer></script>
 </head>
 <body>
     
@@ -26,7 +57,7 @@
     <nav class="navbar">
         <div class="container nav-container">
             <a href="index.html" class="logo">
-                <span class="logo-main">A&T Digital Repair Centre</span>
+                <span class="logo-main">A&amp;T Digital Repair Center</span>
                 <span class="logo-sub">79 THE BROADWAY · WEST EALING W13</span>
             </a>
             <ul class="nav-links" id="navLinks">
@@ -106,7 +137,7 @@
         <div class="container">
             <span class="section-tag" style="color:#00d084;"><i class="fa-solid fa-book-open"></i> Tech Repair Knowledge Hub</span>
             <h2>9 Substantive Guides, Insights &amp; Tech Tips</h2>
-            <p>Written by certified repair technicians at A&T Digital Repair Centre on The Broadway, West Ealing.</p>
+            <p>Written by certified repair technicians at A&amp;T Digital Repair Center on The Broadway, West Ealing.</p>
             <div class="services-grid" style="margin-top: 35px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));">
                 
     <div class="service-card" onclick="window.location.href='blog-console-hdmi-repair.html'" style="cursor: pointer;">
@@ -266,7 +297,7 @@
         <div class="container footer-grid">
             <div class="footer-col">
                 <a href="index.html" class="logo">
-                    <span class="logo-main">A&T Digital Repair Centre</span>
+                    <span class="logo-main">A&amp;T Digital Repair Center</span>
                     <span class="logo-sub">79 THE BROADWAY · WEST EALING W13</span>
                 </a>
                 <p style="margin-top: 14px; font-size: 0.88rem; color: #94a3b8; line-height: 1.6;">
